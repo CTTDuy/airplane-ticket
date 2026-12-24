@@ -28,11 +28,11 @@ Bản 2019 còn sai gì nữa: xem [So với bản 2019](docs/SO-VOI-BAN-2019.md
 
 ## Làm được gì
 
-![Trang chủ: tìm chuyến và các chuyến sắp bay](docs/trang-chu.png)
+![Trang chủ: ô tìm chuyến và bản đồ đường bay](docs/trang-chu.png)
 
 Khách, không cần tài khoản:
 
-- Tìm chuyến theo nơi đi, nơi đến và ngày.
+- Tìm chuyến theo nơi đi, nơi đến và ngày, hoặc bấm nơi đi trên bản đồ.
 - Chọn từ 1 đến 6 ghế trên sơ đồ 20 hàng. Ba hàng đầu là thương gia.
 - Xem lại vé bằng mã đặt chỗ và số điện thoại.
 - Hủy vé, muộn nhất 3 giờ trước giờ bay.
@@ -132,7 +132,7 @@ The tests cover this: 8 customers booking one seat at the same moment, 6 rounds.
 
 Customers, without an account:
 
-- search by origin, destination and date
+- search by origin, destination and date, or click a departure city on the map
 - pick 1 to 6 seats on a 20-row map, with business class in the first three rows
 - look up a ticket with the booking code and phone number
 - cancel up to 3 hours before departure
@@ -189,4 +189,4 @@ Each run leaves a dozen or so closed test flights (codes starting with `ZT`) and
 - A warning when two admins edit the same flight's price. The last one to save overwrites the other.
 - HTTPS. A real deployment needs HTTPS and the `Secure` flag on the session cookie.
 
-The Archivo font is under the [OFL](public/assets/fonts/OFL-Archivo.txt). The outline of Vietnam comes from [Natural Earth](https://www.naturalearthdata.com/) data (public domain). The Hoàng Sa (Paracel) and Trường Sa (Spratly) islands are added from their coordinates and drawn larger than scale.
+Built with plain PHP and MariaDB, no framework. The Archivo font is under the [OFL](public/assets/fonts/OFL-Archivo.txt). The outline of Vietnam comes from [Natural Earth](https://www.naturalearthdata.com/) data (public domain). The Hoàng Sa (Paracel) and Trường Sa (Spratly) islands are added from their coordinates and drawn larger than scale.

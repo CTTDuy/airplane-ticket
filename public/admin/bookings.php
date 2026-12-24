@@ -68,7 +68,7 @@ page_top('Vé đã đặt', 'admin');
     </form>
     <?php if (!$rows): ?><p><?= $find === '' ? 'Chưa có lượt đặt nào.' : 'Không tìm thấy lượt đặt nào.' ?></p><?php else: ?>
     <p><?= $total ?> lượt đặt</p>
-    <div class="table-scroll"><table class="list">
+    <div class="table-scroll"><table class="list stack">
         <thead><tr><th>Mã đặt chỗ</th><th>Chuyến</th><th>Người liên hệ</th><th>Hành khách</th><th>Tổng tiền</th><th>Trạng thái</th></tr></thead>
         <tbody>
         <?php foreach ($rows as $b): $list = $tickets[$b['id']] ?? [] ?>

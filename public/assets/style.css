@@ -51,6 +51,7 @@ strong { font-weight: 600; }
 .site-head .btn.quiet { min-height: 36px; padding: 6px 14px; color: #fff; background: transparent; border-color: rgb(255 255 255 / .28); }
 .site-head .btn.quiet:hover { background: var(--night-2); }
 .site-head :focus-visible, .hero :focus-visible { outline-color: var(--yellow); }
+.hero .search :focus-visible { outline-color: #1f6fd1; }
 .site-foot { border-top: 1px solid var(--line); color: var(--soft); font-size: .875rem; }
 .site-foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding-block: 24px; }
 .site-foot p { margin: 0; }
@@ -262,7 +263,9 @@ progress::-moz-progress-bar { background: var(--ink); }
     .hero .wrap { grid-template-columns: 1fr; padding-block: 24px 32px; }
     .route-map { max-width: 26rem; margin-inline: auto; }
     .row2 { grid-template-columns: 1fr; }
-    .flight { padding: 20px; }
+    .flight { grid-template-columns: 1fr auto; padding: 20px; }
+    .flight-info { grid-column: 1 / -1; }
+    .flight .price { text-align: left; }
     #seat-form { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
     .cabin, .seat-info, .seat-pay { grid-column: 1; grid-row: auto; }
     .cabin { padding: 140px 16px 32px; }
@@ -279,12 +282,12 @@ progress::-moz-progress-bar { background: var(--ink); }
     .list th, .list td { padding-right: 16px; }
     .list td { min-width: 5rem; }
     /* Bảng có nút bấm: mỗi dòng xếp thành khối để nút không bị khuất bên phải. */
-    .list:has(form), .list:has(form) tbody { display: block; }
-    .list:has(form) thead { display: none; }
-    .list:has(form) tr { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
-    .list:has(form) tr:last-child { border-bottom: 0; }
-    .list:has(form) td { padding: 0; border: 0; min-width: 0; }
-    .list:has(form) td:last-child { flex-basis: 100%; }
+    .list:is(.stack, :has(form)), .list:is(.stack, :has(form)) tbody { display: block; }
+    .list:is(.stack, :has(form)) thead { display: none; }
+    .list:is(.stack, :has(form)) tr { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .list:is(.stack, :has(form)) tr:last-child { border-bottom: 0; }
+    .list:is(.stack, :has(form)) td { padding: 0; border: 0; min-width: 0; }
+    .list:is(.stack, :has(form)) td:last-child { flex-basis: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 @media print {
