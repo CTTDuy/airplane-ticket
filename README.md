@@ -1,5 +1,7 @@
 # Airplane Ticket
 
+[![Tests](https://github.com/CTTDuy/airplane-ticket/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/CTTDuy/airplane-ticket/actions/workflows/tests.yml?query=branch%3Amain)
+
 *[English below](#english)*
 
 Trang đặt vé máy bay thu gọn: tìm chuyến, chọn ghế trên sơ đồ, đặt vé, xem lại và hủy.
